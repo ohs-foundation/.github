@@ -12,7 +12,7 @@
 
 **A [Linux Foundation](https://www.linuxfoundation.org/) project · Built on open standards for advancing next-gen global digital health** 
 
-[Intro](#what-is-the-ohs-sf) · [Start Here](#start-here) · [Get Involved](#-get-involved) · [Community](#community) · [History](#project-history) 
+[Intro](#what-is-the-ohs-sf) · [Start Here](#start-here) · [Get Involved](#-get-involved) · [Community](#community) · [History](#project-history) · [Documentation](https://ohs-foundation.github.io/ohs-docs/)
 
 </div>
 
